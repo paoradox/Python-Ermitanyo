@@ -7,6 +7,8 @@ A lightweight Python tool that reads highlighted text and shows a one-sentence a
 
 Designed for personal review workflows: highlight anything with the mouse, get a short answer, keep going. Runs from source or as a standalone Windows `.exe` with no Python installation required on the target machine.
 
+**A ready-to-use executable is available in [`/dist`](./dist) — no Python installation required.**
+
 ## Features
 
 - **Highlight-to-answer** — select text anywhere, get a one-sentence answer
